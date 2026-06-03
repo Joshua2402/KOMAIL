@@ -1,0 +1,10 @@
+[
+  {
+    "username": "Joshua",
+    "email": "joshua.lemoine@komail.com",
+    "age": 13,
+    "security_question": "comment s'appelle mon papa",
+    "security_answer": "Sebastien",
+    "password_hash": "f95d4c4e016cc8c6968033ec5fa9e4bc8ddc28eb1f30f72517a1b2441197437c"
+  }
+]
